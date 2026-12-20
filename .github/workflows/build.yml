@@ -22,6 +22,7 @@ jobs:
           cp -r temp_project/*/* .
         fi
         rm -rf temp_project
+        touch .env.example
 
     - name: Set up JDK 17
       uses: actions/setup-java@v4
