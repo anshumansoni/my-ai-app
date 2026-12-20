@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "459250446842",
+    "project_id": "gen-lang-client-0780469033",
+    "storage_bucket": "gen-lang-client-0780469033.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459250446842:android:e8d18e9571eba16fff3443",
+        "android_client_info": {
+          "package_name": "com.aistudio.supernova.kvxrtp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "459250446842-3im0hd4j0gtcolf1r0hrlknosr94vkf9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.supernova.kvxrtp",
+            "certificate_hash": "01a33378086ab738624662bcaf48c8e6684ff153"
+          }
+        },
+        {
+          "client_id": "459250446842-6tgl1092lb6n606k2fcuqeg9kbutevqu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.supernova.kvxrtp",
+            "certificate_hash": "42490f0d0d7ae2273457b10fb3acb5eee4b59e61"
+          }
+        },
+        {
+          "client_id": "459250446842-bjfsci262qi3eh4jm74q6eupprirmctf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO0kXs_plRq9YwRxGdHjp5j27mfnjxz00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "459250446842-bjfsci262qi3eh4jm74q6eupprirmctf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
